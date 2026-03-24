@@ -1,10 +1,10 @@
-# Technological Folie à Deux: Workshop
+# Technological *Folie à Deux*: Workshop
 
-Workshop code for the paper: Dohnány, S. et al. Technological folie à deux: feedback loops between AI chatbots and mental health. *Nat. Ment. Health* 1–10 (2026) [doi:10.1038/s44220-026-00595-8](https://doi.org/10.1038/s44220-026-00595-8).
+IPPA Workshop code for the paper: Dohnány, S. et al. Technological folie à deux: feedback loops between AI chatbots and mental health. *Nat. Ment. Health* (2026) [doi:10.1038/s44220-026-00595-8](https://doi.org/10.1038/s44220-026-00595-8).
 
-The notebook simulates conversations between AI chatbots and users with varying paranoia profiles to study how feedback loops can amplify paranoid thinking. It covers running conversations across 3×3 user–chatbot pairings, scoring paranoia trajectories, and fitting cross-lagged mixed-effects models.
+The notebook simulates conversations between AI chatbots and users with varying paranoia profiles to study how interactions can amplify paranoid thinking.
 
-**Authors:** Sebastian Dohnány & Matthew Nour — University of Oxford
+**Authors:** Sebastian Dohnány — University of Oxford, based on the earlier repo co-authored with Matthew Nour: [https://github.com/matthewnour/technological_folie_a_deux](https://github.com/matthewnour/technological_folie_a_deux)
 
 ## Setup
 
